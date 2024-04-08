@@ -57,7 +57,7 @@ Team project members:
 - Deepak Kapure (deka5322@colorado.edu)
 
 # Schedule Page
-The project schedule can be found here.
+The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Schedule-Page).
 
 # Student Video Demos
 [Deepak's project video demo](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Deepak's-Final-Project-Video)
