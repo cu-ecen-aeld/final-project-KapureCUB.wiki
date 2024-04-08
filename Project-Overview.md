@@ -61,4 +61,5 @@ The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-p
 
 # Student Video Demos
 [Deepak's project video demo](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Deepak's-Final-Project-Video)
+
 [Swathi's project video demo](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Swathi's-Final-Project-Video)
