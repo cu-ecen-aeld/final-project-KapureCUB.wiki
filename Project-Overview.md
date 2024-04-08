@@ -14,20 +14,24 @@ The project aims to utilize the simple web camera systems available in our daily
 # Motivation
 The project aims to leverage the ubiquity of everyday web cameras to create a 3D representation of the world they observe. By employing readily available hardware like Raspberry Pi and web cameras, we employ and leverage the learnings we have acquired during the AESD course to provide a simple but robust, plug-and-playable solution.
 
+# Block Diagram
+![Figure 1: Block Diagram for Stereo VisionPi system.](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/block-diagram.jpg)
+![Figure 2: Layer diagram of the software stack](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/Layer-diagram.png)
+
 # Target Build System
 The target build system would be Buildroot.
 
 # Hardware Platform
 One Raspberry Pi 3 board would be utilized. We will procure the board from the department. Following additional hardware would be used:
 
-- 2 Logitech C270 Cameras
+- [2 Logitech C270 Cameras](https://www.logitech.com/en-us/products/webcams/c270-hd-webcam.960-000694.html)
 - SD cards for booting kernel and filesystem
 - Associated cabling
 
 # Open Source Projects Used
-- OpenCV 
-- https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/ 
-- https://github.com/savnani5/Depth-Estimation-using-Stereovision
+- [OpenCV](https://opencv.org/releases/)
+- [Raspberry Pi Build reference](https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/) 
+- [Stereo Vision project reference](https://github.com/savnani5/Depth-Estimation-using-Stereovision)
 
 # Previously Discussed Content
 - Socket Programming from assignment 6 
@@ -56,3 +60,5 @@ Team project members:
 The project schedule can be found here.
 
 # Student Video Demos
+[Deepak's project video demo](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Deepak's-Final-Project-Video)
+[Swathi's project video demo](https://github.com/cu-ecen-aeld/final-project-KapureCUB/wiki/Swathi's-Final-Project-Video)
