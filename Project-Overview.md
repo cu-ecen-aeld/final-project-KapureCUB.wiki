@@ -15,8 +15,8 @@ The project aims to utilize the simple web camera systems available in our daily
 The project aims to leverage the ubiquity of everyday web cameras to create a 3D representation of the world they observe. By employing readily available hardware like Raspberry Pi and web cameras, we employ and leverage the learnings we have acquired during the AESD course to provide a simple but robust, plug-and-playable solution.
 
 # Block Diagram
-![Figure 1: Block Diagram for Stereo VisionPi system.](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/block-diagram.jpg)
-![Figure 2: Layer diagram of the software stack](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/Layer-diagram.png)
+![Figure 1: Block Diagram for Stereo VisionPi system.](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/block-diagram.jpg) Figure 1: Block Diagram for Stereo VisionPi system
+![Figure 2: Layer diagram of the software stack](https://github.com/cu-ecen-aeld/final-project-KapureCUB/blob/master/Layer-diagram.png) Figure 2: Layer diagram of the software stack
 
 # Target Build System
 The target build system would be Buildroot.
