@@ -48,12 +48,12 @@ One Raspberry Pi 3 board would be utilized. We will procure the board from the d
 - https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
 
 # Source Code Organization
-- Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-KapureCUB.git 
+- Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam.git 
 - Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-KapureCUB.git
 
 # Group Overview
 Team project members: 
-- Swathi Venkatachalam (swathi.venkatachalam@colorado.edu) 
+- Swathi Venkatachalam (swve3352@colorado.edu) 
 - Deepak Kapure (deka5322@colorado.edu)
 
 # Schedule Page
