@@ -54,7 +54,12 @@ One Raspberry Pi 3 board would be utilized. We will procure the board from the d
 # Group Overview
 Team project members: 
 - Swathi Venkatachalam (swve3352@colorado.edu) 
+* Buildroot Setup on Raspberry Pi
+* Camera Driver
+
 - Deepak Kapure (deka5322@colorado.edu)
+* OpenCV Stereo Vision Application
+* Socket Server Implementation
 
 # Schedule Page
 The project schedule can be found [here](https://github.com/users/KapureCUB/projects/1/views/1).
