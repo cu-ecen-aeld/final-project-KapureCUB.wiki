@@ -49,6 +49,7 @@ One Raspberry Pi 3 board would be utilized. We will procure the board from the d
 
 # Source Code Organization
 - Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam.git 
+- Camera Driver Code will be hosted at https://github.com/SwathiVenkatachalam/AESD_Camera_Driver
 - Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-KapureCUB.git
 
 # Group Overview
