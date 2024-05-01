@@ -13,9 +13,10 @@ See [here]()
 
 # Challenges
 My most difficult challenge when implementing this project were:
-- Adding python support and associated python support packages in buildroot
-- Sending image files via socket to ensure no tearing
-- Dual camera set-up
+- Driver loading on Buildroot issues
+- Wifi Configuration
+- SSH into RPi
+- Testing Driver on Buildroot without socket application
 
 # Lessons learned
 - Developed a better understanding of buildroot
