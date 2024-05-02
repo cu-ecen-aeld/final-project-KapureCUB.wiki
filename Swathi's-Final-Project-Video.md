@@ -6,9 +6,9 @@ See [here](https://drive.google.com/file/d/1drdmkikXmjmPE7bSlXGSCVKrKMp0tzpg/vie
 
 # The video demonstrates:
 - The basic overview of the project
-- Work distribution of the individual contributors
-- Challenges faced by each
-- Learnings
+- My Work distribution
+- Challenges I faced
+- My Learnings
 - A demonstration of the project which calculated the depth map of a captured image
 
 # Challenges
